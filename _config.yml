@@ -1,36 +1,16 @@
 title: LDS Clerks
-description: Practical training resources for ward clerks — checklists, handouts, and follow-up guides linked to official Church instructions.
+description: Ward clerk training resources
 url: https://walkingriver.github.io
 baseurl: /lds-clerks
 
-remote_theme: just-the-docs/just-the-docs
-
-color_scheme: nil
-search_enabled: true
-heading_anchors: true
-
-aux_links:
-  "ChurchofJesusChrist.org":
-    - "https://www.churchofjesuschrist.org"
-  "GitHub":
-    - "https://github.com/walkingriver/lds-clerks"
-
-footer_content: "Not an official publication of The Church of Jesus Christ of Latter-day Saints. Always follow current Church instructions and your stake clerk."
-
 markdown: kramdown
 highlighter: rouge
-kramdown:
-  input: GFM
-  syntax_highlighter: rouge
-
-plugins:
-  - jekyll-remote-theme
-  - jekyll-seo-tag
-  - jekyll-include-cache
 
 exclude:
+  - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
-  - .bundle
-  - README.md
+
+plugins:
+  - jekyll-seo-tag

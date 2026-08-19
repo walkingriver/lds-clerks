@@ -1,10 +1,11 @@
 ---
+layout: default
 title: Readiness Guide
-nav_order: 2
-description: Training handout for newly called ward clerks — responsibilities, Church systems, and recurring tasks with official links.
 ---
 
 # Ward Clerk Readiness Guide (Training Handout)
+
+> **Not official Church material.** Follow the [General Handbook](https://www.churchofjesuschrist.org/study/manual/general-handbook) and published Church instructions first. Where the handbook is silent, or your stake, area, or Church leaders give different direction, follow that. Some sections below describe what **Citrus Ridge Florida Stake** does as one example — your stake may do things slightly differently.
 
 ## Official “getting started” starting point
 
@@ -399,9 +400,9 @@ Know (local practice): Even though ward-level membership-audit logistics may be 
 
 ---
 
-## Local Ward Clerk Service Calendar (recommended practice)
+## Citrus Ridge stake service calendar (example — your stake may differ)
 
-This table is a **stake-created checklist** to help new ward clerks avoid last-minute issues. Some items are local operational practices (for example, missionary communications and 1099s); treat those as “do what your stake does.”
+This table is what **Citrus Ridge Florida Stake** uses to help new ward clerks avoid last-minute issues. It is **not** handbook policy. Some rows are local operational practices (for example, missionary communications and 1099s). **Ask your stake clerk** what your stake expects — follow the handbook and your leaders’ direction when they differ from this list.
 
 ### Month-by-month checklist
 

@@ -1,10 +1,11 @@
 ---
+layout: default
 title: Training Follow-Up
-nav_order: 3
-description: Check-in document for ward clerks a few weeks into service — confidence check and hands-on skill verification.
 ---
 
 # Ward Clerk Follow-Up (Give After a Few Weeks)
+
+> **Not official Church material.** Follow the [General Handbook](https://www.churchofjesuschrist.org/study/manual/general-handbook) and published Church instructions first. Where the handbook is silent, or your stake, area, or Church leaders give different direction, follow that.
 
 Use this as a short check-in document after a new ward clerk has been serving for a few weeks.
 
