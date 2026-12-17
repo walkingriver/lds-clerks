@@ -146,7 +146,7 @@ https://techa.churchofjesuschrist.org/wiki/Zoom_FAQ
 
 Know: Streams are limited by Church policy, and the rules sit in three places:
 
-- The bishop authorizes livestreaming sacrament meetings, funerals, and other ward meetings. The stake president authorizes stake conference and other stake meetings (Handbook 29.7). Streaming an ordinance itself, such as a baptism, is narrower: when a close family member is not able to attend in person, the bishop or stake president may authorize streaming the ordinance to that person (38.2.3). In-person attendance is preferred.
+- The bishop authorizes livestreaming sacrament meetings, funerals, and other ward meetings. The stake president authorizes stake conference and other stake meetings (Handbook 29.7). Streaming an ordinance itself is narrower: when a close family member is not able to attend in person, streaming to that person may be authorized (38.2.3). The bishop authorizes streaming baby blessings, baptisms, confirmations, and Aaronic Priesthood ordinations. The stake president authorizes streaming Melchizedek Priesthood ordinations and the setting apart of missionaries. If the absent close family member is serving a full-time mission, the mission president's approval is also required. In-person attendance is preferred.
 - A livestream of a sacrament meeting must not include the administration of the sacrament. Pause the stream during the sacrament and restart it after (38.2.3).
 - No one should take photographs or make video recordings of sacrament meetings or stake conferences (29.8), or of ordinances, blessings, or baptismal services (38.2.2).
 - Stream recordings of ward and stake meetings, and of ordinances, should be deleted within one day after the meeting (29.7, 38.2.3).
@@ -176,11 +176,13 @@ https://www.churchofjesuschrist.org/learn/gospel-stream-mobile-and-ott-app?lang=
 
 Know: When official help articles do not match your situation, the Tech Forum provides technical forums where other leaders and technology users share troubleshooting experience and workarounds, including clerk, finance, membership, and meetinghouse technology forums. Use it for peer insight, then go back to the official Help Center when you need the authoritative answer. Forum posts are not Church policy, and specific financial or membership information does not belong there.
 
-Know the status, checked December 17, 2026: the Tech Forum and TechWiki were announced for decommissioning December 15, 2026, and their content moved to the Help Center. The main `tech.churchofjesuschrist.org/forum/` and wiki links now redirect to a generic Technology Specialist Training page. The `techa.churchofjesuschrist.org` mirror still serves the forum and wiki, with forum posts as recent as December 16, 2026. Use the techa links below while they last, and expect them to disappear.
+Know the status, checked December 17, 2026: the Tech Forum and TechWiki were announced for decommissioning December 15, 2026, TechWiki content moved to the Help Center; no migration path was announced for Tech Forum discussions, so do not expect old forum threads there. The main `tech.churchofjesuschrist.org/forum/` and wiki links now redirect to a generic Technology Specialist Training page. The `techa.churchofjesuschrist.org` mirror still serves the forum and wiki, with forum posts as recent as December 16, 2026. Use the techa links below while they last, and expect them to disappear.
 
 Unofficial peer help, techa mirror:
 https://techa.churchofjesuschrist.org/forum/
 https://techa.churchofjesuschrist.org/wiki/Main_Page
+
+Forum signatures in December 2026 also point to a successor community forum at churchtechforum.org. It is not sponsored or endorsed by the Church, so treat it the same way: peer insight only, confirm in the Help Center.
 
 Know the official order: Help Center article for the task first, then your stake clerk, then Help, then Contact Us, inside LCR for Church support.
 
@@ -486,7 +488,7 @@ https://www.churchofjesuschrist.org/tools/help/the-financial-statement-for-wards
 
 ## 8B) Weekly finance basics (donations, expenses, budget, missionary funds)
 
-Know: Only the bishop and his counselors receive tithing and other offerings. Clerks do not receive them, and neither do spouses or family members. Aaronic Priesthood holders may gather fast offerings when authorized (Handbook 34.3, 34.5). Recording and depositing follow the companionship principle: two persons actively involved, a bishopric member and a clerk or two bishopric members if a clerk is unavailable (Handbook 34.5.1), deposits the same day or the next business day, and funds are never left in the meetinghouse overnight. There are no local bank accounts and no petty cash. Contributions cannot be refunded.
+Know: Only the bishop and his counselors receive tithing and other offerings. Clerks do not receive them, and neither do spouses or family members. Aaronic Priesthood holders may gather fast offerings when authorized (Handbook 34.3, 34.5). Recording and depositing follow the companionship principle: two persons actively involved, a bishopric member and a clerk or two bishopric members if a clerk is unavailable (Handbook 34.5.1), deposit the same day the funds are opened and verified where a 24-hour bank depository is available. Only where no 24-hour depository is available and the bank is closed on Sunday does the bishop designate a Melchizedek Priesthood holder, normally a bishopric member, to deposit the next business day, keeping the funds secure until then (Handbook 34.5.4). Funds are never left in the meetinghouse overnight or unattended. There are no local bank accounts and no petty cash. Contributions cannot be refunded.
 
 Know: Bishoprics and clerks review **Sacred Funds, Sacred Responsibilities** at least once a year.
 
@@ -543,7 +545,7 @@ Know: The stake clerk is a member of the stake council, works under the stake pr
 
 Know: The finance-assigned stake clerk or assistant records and deposits funds with a stake presidency member, reviews the financial statement monthly, helps prepare the annual stake budget, verifies each ward submitted its tithing declaration report, participates in financial audits and corrective action, and assists bishoprics with training ward clerks (34.1.2). The stake clerk ensures the semiannual membership audit in each ward (33.6.19) and meets new ward clerks soon after they are called and all ward clerks at least twice a year (33.3.2.2).
 
-Know: Who activates a temple recommend in LCR depends on the type. A bishopric member or the branch president activates proxy baptism and confirmation recommends for unendowed members (Handbook 26.3.1). In a stake, a stake presidency member or a stake clerk activates endowed members' recommends (26.3.2). Interviewing, issuing, and signing recommends belong to the stake presidency and bishopric, not the clerk.
+Know: Who activates a temple recommend in LCR depends on the type. A bishopric member or the branch president activates proxy baptism and confirmation recommends for unendowed members (Handbook 26.3.1). In a stake, a stake presidency member or a stake clerk activates endowed members' recommends (26.3.2). Interviewing and signing recommends belong to the stake presidency and bishopric, not the clerk. The administrative step is different: in the physical-signature process, a ward leader or clerk may issue and print the recommend before the stake interview if needed, and a stake leader or clerk may activate it after the stake interview. That does not make the clerk the interviewer or signer.
 
 Official reference: "Activate or Change the Status of Temple Recommends"
 https://www.churchofjesuschrist.org/tools/help/activate-or-change-the-status-of-temple-recommends?lang=eng
