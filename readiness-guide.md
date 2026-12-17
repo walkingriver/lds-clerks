@@ -182,7 +182,7 @@ Unofficial peer help, techa mirror:
 <https://techa.churchofjesuschrist.org/forum/>
 <https://techa.churchofjesuschrist.org/wiki/Main_Page>
 
-Forum signatures in December 2026 also point to a successor community forum at [churchtechforum.org](https://churchtechforum.org). It is not sponsored or endorsed by the Church, so treat it the same way: peer insight only, confirm in the Help Center.
+A successor community forum, [churchtechforum.org](https://churchtechforum.org), was created privately in December 2026 by former Tech Forum regulars after the decommissioning announcement. It mirrors the old forum structure, including clerk, finance, and membership sections, but started fresh: old forum content was not migrated, for legal reasons. It is not an official Church forum, is not sponsored or endorsed by the Church, and is not a pathway to official support. Reading is public; posting requires a free account, and everything posted there is completely public, so never post full names of others, birthdates, or membership record numbers. Treat it the same way: peer insight only, confirm in the Help Center.
 
 Know the official order: Help Center article for the task first, then your stake clerk, then Help, then Contact Us, inside LCR for Church support.
 
