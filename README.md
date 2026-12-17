@@ -2,7 +2,7 @@
 
 Training handouts for **ward clerks** and the **stake clerks** who train them.
 
-**Live site:** https://walkingriver.github.io/lds-clerks/
+**Live site:** <https://walkingriver.github.io/lds-clerks/>
 
 ## Guides
 
@@ -39,4 +39,4 @@ git push -u origin main
 
 Then in the repo: **Settings, Pages, Deploy from branch, `main` / `/ (root)`**.
 
-The site will be live at https://walkingriver.github.io/lds-clerks/ in a minute or two.
+The site will be live at <https://walkingriver.github.io/lds-clerks/> in a minute or two.

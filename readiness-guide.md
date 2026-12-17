@@ -12,15 +12,15 @@ title: Readiness Guide
 Before you start, you should be sustained and set apart, and your calling should be recorded in Leader and Clerk Resources (LCR). System access follows the recorded calling, so until that happens you will not have access to most of the resources below, and access can lag the recording by some hours.
 
 Official reference: "Getting Started" (My Calling as a Ward Clerk)
-https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/getting-started?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/getting-started?lang=eng>
 
 Official reference: "Getting Started for Ward Clerks" (Help Center presentations)
-https://www.churchofjesuschrist.org/tools/help/getting-started-for-ward-clerks?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/getting-started-for-ward-clerks?lang=eng>
 
 Stake clerks: there is no "My Calling as a Stake Clerk" manual. Your official starting points are General Handbook chapters 6, 33, and 34 and the Help Center presentations below.
 
 Official reference: "Getting Started for Stake Clerks"
-https://www.churchofjesuschrist.org/help/support/getting-started/stake-clerk-introduction?lang=eng
+<https://www.churchofjesuschrist.org/help/support/getting-started/stake-clerk-introduction?lang=eng>
 
 For every official resource, classified by category, see the [Official Resources](official-resources.html) page in this site.
 
@@ -49,7 +49,7 @@ Know the official assistant titles: **assistant ward clerk**, **assistant ward c
 Know: You coordinate with the executive secretary, quorum and organization secretaries, and the ward council. The executive secretary is a distinct calling (Handbook 7.3): agendas, follow-up, and scheduling bishopric appointments, including temple recommend renewal interviews. Record keeping and reports belong to the clerks. Do not assign each other's duties without the bishop's direction.
 
 Official reference: "Who Do I Work With?" (My Calling as a Ward Clerk)
-https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/who-do-i-work-with?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/who-do-i-work-with?lang=eng>
 
 ### C. Who calls you, and who trains you
 
@@ -58,7 +58,7 @@ Know: The ward clerk, assistant ward clerks, and ward executive secretary are re
 Know: The stake clerk meets each new ward clerk soon after he is called, and meets with ward clerks at least twice a year to review financial records, membership records, certificates, the semiannual membership audit, and unit history (33.3.2.2). The ward clerk instructs assistant ward clerks and quorum and organization secretaries (33.4.2.2).
 
 Official reference: General Handbook chapter 30, Callings in the Church
-https://www.churchofjesuschrist.org/study/manual/general-handbook/30-callings-in-the-church?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/general-handbook/30-callings-in-the-church?lang=eng>
 
 ---
 
@@ -73,7 +73,7 @@ Know: Records should be kept only as long as they are needed for administrative,
 Know: The Church provides explicit retention expectations for membership records, ordinance information forms, confidential records, and financial records.
 
 Official reference: "Retention of Records"
-https://www.churchofjesuschrist.org/tools/help/retention-of-records?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/retention-of-records?lang=eng>
 
 ### C. Confidentiality, passwords, and shared computers
 
@@ -90,7 +90,7 @@ Know: Never share your Church username or password with counselors, clerks, exec
 Know: LCR is where many clerk recordkeeping tasks are completed, and your recorded calling determines feature access. Member Tools and LCR will both be renamed "Member and Leader Tools" in 2027, so expect names and menus to change.
 
 Official reference: "Leader and Clerk Resources (LCR) Frequently Asked Questions"
-https://www.churchofjesuschrist.org/tools/help/leader-and-clerk-resources-lcr-frequently-asked-questions?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/leader-and-clerk-resources-lcr-frequently-asked-questions?lang=eng>
 
 Also know: The **Help** menu in LCR is invaluable when you hit a question you cannot answer, a calling you cannot release or change, or an access or setup issue you cannot resolve from training alone. Use the Help Center article for the task first, then your stake clerk, then Help, then Contact Us, inside LCR, which routes to Church support including the Global Services Department. No official response time is promised, so do not plan around one.
 
@@ -99,36 +99,36 @@ Also know: The **Help** menu in LCR is invaluable when you hit a question you ca
 Know: Member Tools supports administration and record and ordinance actions, including "Manage Records" for bishops and clerks, attendance recording, and temple recommends. Access is by calling. It is not full parity with LCR: some actions, such as move restrictions and the membership audit, remain in LCR.
 
 Official reference: "About Member Tools"
-https://www.churchofjesuschrist.org/tools/help/about-member-tools?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/about-member-tools?lang=eng>
 
 ### C. CDOL (Church Directory of Organizations and Leaders)
 
 Know: CDOL is a directory used by authorized priesthood leaders and clerks to find information about Church units, organizations, and leaders, including contact information.
 
 Official reference: CDOL
-https://cdol.churchofjesuschrist.org/cdol/
+<https://cdol.churchofjesuschrist.org/cdol/>
 
-Note: older handouts linked a TechWiki article about CDOL at tech.churchofjesuschrist.org. That hostname now redirects to a training page. The techa mirror still served the wiki when checked December 17, 2026, but TechWiki content may not reflect official Church information, so link CDOL itself first: https://techa.churchofjesuschrist.org/wiki/CDOL
+Note: older handouts linked a TechWiki article about CDOL at tech.churchofjesuschrist.org. That hostname now redirects to a training page. The techa mirror still served the wiki when checked December 17, 2026, but TechWiki content may not reflect official Church information, so link CDOL itself first: <https://techa.churchofjesuschrist.org/wiki/CDOL>
 
 ### D. CNM (Church Network Manager)
 
 FYI (most ward clerks will never need this): CNM is a web-based tool for viewing and managing network devices in Church meetinghouses. It is primarily a stake technology specialist tool, with limited leader and clerk access. If the meetinghouse network is down, call your stake technology specialist.
 
 Official reference: "What Is Church Network Manager"
-https://www.churchofjesuschrist.org/tools/help/wiki/what-is-church-network-manager?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/wiki/what-is-church-network-manager?lang=eng>
 
 ### E. Meet Portal (meet.ChurchofJesusChrist.org) for local broadcasts
 
 Know: The Meet Portal lets authorized leaders manage and publish ward and stake meeting broadcasts, with secure viewing through the Gospel Stream mobile app and Broadcasts.ChurchofJesusChrist.org, including guest event codes for private events. Managing Church Zoom licenses in the portal is limited to stake, district, and mission technology specialists. Creating and publishing events is available to presidencies, including the ward executive secretary and clerk, and to technology specialists.
 
 Official reference: Meet Portal
-https://meet.churchofjesuschrist.org
+<https://meet.churchofjesuschrist.org>
 
 Official reference: "Church Zoom License"
-https://www.churchofjesuschrist.org/tools/help/wiki/church-zoom-license?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/wiki/church-zoom-license?lang=eng>
 
 Unofficial how-to, still working on the techa mirror when checked December 17, 2026: "Meet-Portal Events Section and Live Watch Page" (TechWiki)
-https://techa.churchofjesuschrist.org/wiki/index.php?title=Using_Meet_Portal
+<https://techa.churchofjesuschrist.org/wiki/index.php?title=Using_Meet_Portal>
 
 #### Zoom accounts and approved streaming (use Church-provided Zoom)
 
@@ -137,10 +137,10 @@ Know: There is one Church-provided Zoom license for each stake, ward, branch, mi
 Know: When streaming local meetings, use the Church-provided Zoom webinar setup and publish through the Meet Portal workflow, rather than using personal or private accounts or other non-approved streaming setups.
 
 Official reference: "Church Zoom License"
-https://www.churchofjesuschrist.org/tools/help/wiki/church-zoom-license?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/wiki/church-zoom-license?lang=eng>
 
 Unofficial FAQ, still working on the techa mirror when checked December 17, 2026: "Zoom FAQ" (TechWiki)
-https://techa.churchofjesuschrist.org/wiki/Zoom_FAQ
+<https://techa.churchofjesuschrist.org/wiki/Zoom_FAQ>
 
 #### What not to stream or record (ordinances and sacrament meeting)
 
@@ -154,23 +154,23 @@ Know: Streams are limited by Church policy, and the rules sit in three places:
 Local practice, not handbook policy: if a bishop or stake presidency member asks for a recording, this stake still follows the one-day deletion guidance, does not share or upload the recording, and deletes it as soon as possible. The handbook gives no recording-request exception. Ask your stake clerk what your stake expects.
 
 Official reference: General Handbook chapter 29, Meetings in the Church (29.7 streaming, 29.8 photographs and recordings)
-https://www.churchofjesuschrist.org/study/manual/general-handbook/29-meetings-in-the-church?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/general-handbook/29-meetings-in-the-church?lang=eng>
 
 Official reference: General Handbook chapter 38, Church Policies and Guidelines (38.2.2, 38.2.3)
-https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng>
 
 ### F. Broadcasts (broadcasts.ChurchofJesusChrist.org) for viewing
 
 Know: `broadcasts.churchofjesuschrist.org`, titled Events and Broadcasts, is where members watch and listen to Church broadcasts and live events. Local events require sign-in or a guest event code. There is also an official collection page for broadcast and live event recordings, and the Gospel Stream app for published local events.
 
 Official reference: Events and Broadcasts
-https://broadcasts.churchofjesuschrist.org/
+<https://broadcasts.churchofjesuschrist.org/>
 
 Official reference: "Broadcast and Live Event Recordings"
-https://www.churchofjesuschrist.org/media/collection/broadcasts?lang=eng
+<https://www.churchofjesuschrist.org/media/collection/broadcasts?lang=eng>
 
 Official reference: "Gospel Stream"
-https://www.churchofjesuschrist.org/learn/gospel-stream-mobile-and-ott-app?lang=eng
+<https://www.churchofjesuschrist.org/learn/gospel-stream-mobile-and-ott-app?lang=eng>
 
 ### G. Technical forums for peer-to-peer help, and where to get official help
 
@@ -179,18 +179,18 @@ Know: When official help articles do not match your situation, the Tech Forum pr
 Know the status, checked December 17, 2026: the Tech Forum and TechWiki were announced for decommissioning December 15, 2026, TechWiki content moved to the Help Center; no migration path was announced for Tech Forum discussions, so do not expect old forum threads there. The main `tech.churchofjesuschrist.org/forum/` and wiki links now redirect to a generic Technology Specialist Training page. The `techa.churchofjesuschrist.org` mirror still serves the forum and wiki, with forum posts as recent as December 16, 2026. Use the techa links below while they last, and expect them to disappear.
 
 Unofficial peer help, techa mirror:
-https://techa.churchofjesuschrist.org/forum/
-https://techa.churchofjesuschrist.org/wiki/Main_Page
+<https://techa.churchofjesuschrist.org/forum/>
+<https://techa.churchofjesuschrist.org/wiki/Main_Page>
 
-Forum signatures in December 2026 also point to a successor community forum at churchtechforum.org. It is not sponsored or endorsed by the Church, so treat it the same way: peer insight only, confirm in the Help Center.
+Forum signatures in December 2026 also point to a successor community forum at [churchtechforum.org](https://churchtechforum.org). It is not sponsored or endorsed by the Church, so treat it the same way: peer insight only, confirm in the Help Center.
 
 Know the official order: Help Center article for the task first, then your stake clerk, then Help, then Contact Us, inside LCR for Church support.
 
 Official reference: Help Center
-https://www.churchofjesuschrist.org/tools/help/
+<https://www.churchofjesuschrist.org/tools/help/>
 
 Official reference: "Global Services Department, Meetinghouse Support"
-https://www.churchofjesuschrist.org/tools/help/wiki/global-services-department-meetinghouse-support?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/wiki/global-services-department-meetinghouse-support?lang=eng>
 
 ### H. CCAM (ccam.churchofjesuschrist.org)
 
@@ -198,7 +198,7 @@ FYI (you may never need this): `ccam.churchofjesuschrist.org` is the **Clerk Com
 
 How it works, at a high level: CCAM displays the wards and branches assigned to your stake or district. Click a ward or branch to view the computers assigned to that unit, and click a computer to update its status. If a clerk computer is missing from the list, add its serial number and follow the enrollment instructions.
 
-Official website: https://ccam.churchofjesuschrist.org
+Official website: <https://ccam.churchofjesuschrist.org>
 
 ---
 
@@ -211,14 +211,14 @@ Know: The ward clerk or an assistant records sacrament meeting attendance each w
 Know: The attendance count includes everyone attending in person or by streaming, including visitors. Ward members who attend another ward are counted in the ward they attend.
 
 Official reference: "Quarterly Report, Step-by-Step" (section: "Sacrament Meeting Attendance")
-https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng>
 
 ### 4.2 Weekly and ongoing: train and coordinate recordkeeping inputs
 
 Know: You work with quorum and organization secretaries to collect required reports and ensure accuracy. Their secretaries and advisers record weekly class and quorum attendance. You instruct the secretaries, especially when they are newly called, when tools change, or when records are improper, and you can record attendance for any organization (Handbook 33.4.2.2, 33.5.1.1).
 
 Official reference: "Who Do I Work With?" (My Calling as a Ward Clerk)
-https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/who-do-i-work-with?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/who-do-i-work-with?lang=eng>
 
 ### 4.3 Record callings and prepare Officers Sustained forms
 
@@ -227,10 +227,10 @@ Know: Recording callings is core clerk work. Once a person has been called, sust
 Know: The ward clerk prepares the Officers Sustained form for ward conference. The stake clerk prepares the form and the Stake Conference Report for stake conference (Handbook 29.2.3, 29.3.1, 33.3.2.1). Recording a new bishop is a stake clerk task. A ward clerk is not authorized to do it.
 
 Official reference: "Officers Sustained Form"
-https://www.churchofjesuschrist.org/tools/help/officers-sustained-form?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/officers-sustained-form?lang=eng>
 
 Official reference: "Record a New Bishop, Step-by-Step" (stake clerk)
-https://www.churchofjesuschrist.org/tools/help/record-a-new-bishop?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/record-a-new-bishop?lang=eng>
 
 ---
 
@@ -255,10 +255,10 @@ Know: Class and quorum attendance is recorded each week using **Class and Quorum
 Know: Elders quorum and Relief Society presidencies conduct ministering interviews at least quarterly and keep a record of them. Interview status flows into the Quarterly Report. Clerks do not conduct these interviews.
 
 Official reference: "Quarterly Report, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng>
 
 Official reference: "Quarterly Report Line Descriptions"
-https://www.churchofjesuschrist.org/tools/help/quarterly-report-line-descriptions?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/quarterly-report-line-descriptions?lang=eng>
 
 ---
 
@@ -277,17 +277,17 @@ Know: Missionaries record baptism and confirmation information, which creates a 
 Know: There is no official requirement to print Individual Ordinance Summary copies for the convert and for the missionaries' offices. Review the Individual Ordinance Summary with the new member for accuracy, and print a copy when the member asks for one or when it helps the member verify the record. That is good practice, not a reporting requirement.
 
 Official reference: "Receive and Use Records"
-https://www.churchofjesuschrist.org/tools/help/receive-and-use-records?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/receive-and-use-records?lang=eng>
 
 Official reference: "Prepare Ordinance Certificates"
-https://www.churchofjesuschrist.org/tools/help/prepare-ordinance-certificates?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/prepare-ordinance-certificates?lang=eng>
 
 ### 6.3 Record baptism and confirmation for a child who is a member of record
 
 Know: The clerk prints the Baptism and Confirmation form, the child's parent or legal guardian signs it, the bishop or an assigned counselor interviews the child and signs the form, and after the ordinance the clerk records it, prepares a certificate, and provides it for the bishop's signature.
 
 Official reference: "Baptism and Confirmation for a Child Who Is a Member of Record"
-https://www.churchofjesuschrist.org/tools/help/record-a-baptism-and-confirmation-for-a-child-who-is-a-member-of-record?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/record-a-baptism-and-confirmation-for-a-child-who-is-a-member-of-record?lang=eng>
 
 ### 6.4 Create members of record when children are blessed in sacrament meeting
 
@@ -313,10 +313,10 @@ Responsibilities (who does what):
 Recommended local practice (FYI, not handbook): for each baptism and confirmation, strongly consider having a ward clerk or assistant clerk-membership attend and bring a blank new membership record form as a backup, especially for the convert. Even if missionaries do most of the work, this helps catch missing details immediately and reduces rework later if something is incorrect or incomplete.
 
 Official reference: "Create a Membership Record"
-https://www.churchofjesuschrist.org/tools/help/create-a-membership-record?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/create-a-membership-record?lang=eng>
 
 Official reference: "Information Required to Create a Record"
-https://www.churchofjesuschrist.org/tools/help/information-required-to-create-a-record?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/information-required-to-create-a-record?lang=eng>
 
 ---
 
@@ -337,19 +337,19 @@ Know: The Church provides rules for records temporarily away from home. If a mem
 Know: If a member moves while formal membership restrictions or another serious concern is pending, the bishop, or the ward clerk with the bishop's authorization, may place a move restriction in LCR. The record will not move until removal is authorized by the priesthood leader who placed the restriction (Handbook 33.6.15), which in practice means the current bishop of the unit that placed it, so a released bishop does not block removal. A clerk removes it only with that bishop's authorization. Restrictions placed by Church headquarters for administrative purposes are removed through the Global Services Department.
 
 Official reference: "Place or Remove a Move Restriction"
-https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng>
 
 Official reference: "Move Records Out, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng>
 
 ### 7.3 Records moved in (LCR report), FYI and recommended practice
 
 Know: When membership records are transferred into your ward, LCR includes the **Members Moved In** report that shows which records have been received. The official duty is to contact new members soon after their records arrive and review the Individual Ordinance Summary with them for accuracy (Handbook 33.6.3).
 
-Link and path (in LCR, sign-in and calling required): https://lcr.churchofjesuschrist.org/mlt/report/members-moved-in?lang=eng
+Link and path (in LCR, sign-in and calling required): <https://lcr.churchofjesuschrist.org/mlt/report/members-moved-in?lang=eng>
 
 Official reference: "Request Records into the Ward"
-https://www.churchofjesuschrist.org/tools/help/request-records-into-the-ward?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/request-records-into-the-ward?lang=eng>
 
 Recommended local practice:
 
@@ -386,7 +386,7 @@ Additional guidelines for this stake and area (unofficial local restriction):
 Obviously, if you find them, the clerk should move their record to the appropriate ward and update their address, as appropriate. Moving records to the correct ward is always better than leaving them lost.
 
 Official reference: "Move Records Out, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng>
 
 ---
 
@@ -397,7 +397,7 @@ Know: The bishop begins tithing declaration on or after **September 1**. Clerks 
 Know: Older handouts that say the tithing declaration report is submitted by January 15 are outdated. January is for tax statements, not declarations.
 
 Official reference: "Conduct Tithing Declaration"
-https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng>
 
 ---
 
@@ -462,27 +462,27 @@ Examples of warning signs bishops should focus on include:
 If Finance dashboard **Action Items** include **checks that have not been cashed**, treat them as issues to resolve promptly.
 
 Official reference: "Finance Summary" (map of the LCR Finance menus, including Reports and Action Items)
-https://www.churchofjesuschrist.org/tools/help/finance-summary?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/finance-summary?lang=eng>
 
 ### How this connects to the twice-yearly financial audits
 
 Know: Stake auditors audit the stake, wards, and FamilySearch centers **twice each year** (Handbook 34.7.3). Help Center dates: the year-end audit, covering July through December, is conducted January 15 through the end of February and submitted by **March 15**. The midyear audit, covering January through June, is conducted July 15 through the end of August and submitted by **September 15**. Items repeatedly showing up as outstanding, such as missing deposits or reports, unreported expenses, overdrawn categories, and fast-offering issues, often become audit exceptions and require corrective action.
 
 Official reference: "When to Conduct Audits"
-https://www.churchofjesuschrist.org/tools/help/when-to-conduct-audits?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/when-to-conduct-audits?lang=eng>
 
 Official reference: "Auditing a Ward"
-https://www.churchofjesuschrist.org/tools/help/auditing-a-ward?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/auditing-a-ward?lang=eng>
 
 ### Bishop review is the bishop's own responsibility
 
 Know: The bishop reviews the financial statement each month and ensures issues are resolved promptly. Counselors and clerks help with preparation and recordkeeping, and the handbook expects the bishop to delegate some finance work. It does not make the monthly review someone else's responsibility. The bishop remains responsible and should personally review the statement. Separately, the bishop or stake president must review **each payment**. Payments need two authorized approvers, one from the bishopric or stake presidency, and no one approves a payment to himself (Handbook 34.5.7).
 
 Official reference: General Handbook chapter 34, Finances and Audits
-https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits?lang=eng
+<https://www.churchofjesuschrist.org/study/manual/general-handbook/34-finances-and-audits?lang=eng>
 
 Official reference: "The Financial Statement for Wards and Stakes"
-https://www.churchofjesuschrist.org/tools/help/the-financial-statement-for-wards-and-stakes?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/the-financial-statement-for-wards-and-stakes?lang=eng>
 
 ---
 
@@ -493,23 +493,23 @@ Know: Only the bishop and his counselors receive tithing and other offerings. Cl
 Know: Bishoprics and clerks review **Sacred Funds, Sacred Responsibilities** at least once a year.
 
 Official reference: "Sacred Funds, Sacred Responsibilities"
-https://www.churchofjesuschrist.org/tools/help/sacred-funds-sacred-responsibilities?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/sacred-funds-sacred-responsibilities?lang=eng>
 
 Official reference: "Weekly Donations, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/weekly-donations?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/weekly-donations?lang=eng>
 
 Official reference: "Record Donations, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/record-donations?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/record-donations?lang=eng>
 
 Know: The annual budget begins well before the calendar year. Organizations estimate their needs, and the budget is compiled within the anticipated allowance (Handbook 34.6.1). The allowance itself is allocated quarterly from attendance, so the specific request and compilation months in the calendar below are local scheduling, not handbook deadlines.
 
 Official reference: "The Budget Allowance"
-https://www.churchofjesuschrist.org/tools/help/the-budget-allowance?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/the-budget-allowance?lang=eng>
 
 Know: Ward missionary fund balances are reviewed regularly and shared with those responsible for the missionary's support, such as parents. An account is brought to zero when the missionary's service ends and final settlement is made, not on a January schedule. Excess amounts are handled under Handbook 24.3.4 and 34.4.3. Local budget and fast-offering funds may not be used for missionary support.
 
 Official reference: "Missionary Finances, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/missionary-finances?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/missionary-finances?lang=eng>
 
 ---
 
@@ -518,10 +518,10 @@ https://www.churchofjesuschrist.org/tools/help/missionary-finances?lang=eng
 Know: Financial audits are a stake process. At least two stake auditors are called, approved by the stake presidency and high council, and not sustained. **Stake clerks and assistant stake clerks may not serve as stake auditors** (Handbook 34.7.2). The presiding officer and the finance clerk are available during the audit to answer questions. Exceptions are corrected promptly, even if the audit is submitted before every exception is resolved (34.7.3).
 
 Official reference: "Auditing a Ward"
-https://www.churchofjesuschrist.org/tools/help/auditing-a-ward?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/auditing-a-ward?lang=eng>
 
 Official reference: "Auditing the Stake, Step-by-Step"
-https://www.churchofjesuschrist.org/tools/help/auditing-the-stake?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/auditing-the-stake?lang=eng>
 
 ### 9A) Membership audit (semiannual, completed by June 15 and December 15)
 
@@ -530,10 +530,10 @@ Know: Twice each year the **stake clerk or an assistant stake clerk ensures** th
 Know: Older material calling this an annual audit due June 30 is outdated. May and November in the calendar below are the Citrus Ridge local target months, set about a month ahead of the official June 15 and December 15 completion dates to leave margin for correcting exceptions. Work to May and November here; June 15 and December 15 are the last possible days, not the plan.
 
 Official reference: "Membership Audit"
-https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng>
 
 Official reference: "Reports and Statements" (index that includes the Record-Keeping Status Report)
-https://www.churchofjesuschrist.org/tools/help/reports-and-statements?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/reports-and-statements?lang=eng>
 
 Know (local practice): even though the stake clerk ensures the audit happens, the **assistant ward clerk-membership** should make sure the ward's part is complete before the due date, because exceptions create follow-up work later.
 
@@ -548,47 +548,47 @@ Know: The finance-assigned stake clerk or assistant records and deposits funds w
 Know: Who activates a temple recommend in LCR depends on the type. A bishopric member or the branch president activates proxy baptism and confirmation recommends for unendowed members (Handbook 26.3.1). In a stake, a stake presidency member or a stake clerk activates endowed members' recommends (26.3.2). Interviewing and signing recommends belong to the stake presidency and bishopric, not the clerk. The administrative step is different: in the physical-signature process, a ward leader or clerk may issue and print the recommend before the stake interview if needed, and a stake leader or clerk may activate it after the stake interview. That does not make the clerk the interviewer or signer.
 
 Official reference: "Activate or Change the Status of Temple Recommends"
-https://www.churchofjesuschrist.org/tools/help/activate-or-change-the-status-of-temple-recommends?lang=eng
+<https://www.churchofjesuschrist.org/tools/help/activate-or-change-the-status-of-temple-recommends?lang=eng>
 
 Know: Stake and ward technology specialists are distinct callings, not assistant clerks. Stake specialists serve under the guidance of the stake clerk, and ward specialists under the ward clerk (Handbook 33.10). They support streaming, computers, inventory, security, and backups.
 
 Official reference: "Technology Specialist Calling and Support"
-https://www.churchofjesuschrist.org/callings/technology-specialist?lang=eng
+<https://www.churchofjesuschrist.org/callings/technology-specialist?lang=eng>
 
 Know: Unit history is no longer a compiled annual submission. Since January 2024, leaders contribute stories in the Unit History tool throughout the year, and stake and ward clerks organize and coordinate the collection (33.7.1). A monthly review is a local cadence, not a handbook deadline.
 
 Official reference: Unit History tool
-https://unithistory.churchofjesuschrist.org/
+<https://unithistory.churchofjesuschrist.org/>
 
 ---
 
 ## Quick "success checklist" (self-check before you are fully independent)
 
 - I can explain how I support and sustain the bishop and work with the executive secretary, secretaries, and ward council.
-  https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/who-do-i-work-with?lang=eng
+  <https://www.churchofjesuschrist.org/study/manual/my-calling-as-a-ward-clerk/who-do-i-work-with?lang=eng>
 - I can record sacrament meeting attendance weekly so the Quarterly Report auto-updates.
-  https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng>
 - I can complete, review with the bishop, and submit the Quarterly Report before the 15th after quarter end.
-  https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng>
 - I can record callings in LCR with standard callings once people are called, sustained, and set apart, and prepare the Officers Sustained form.
-  https://www.churchofjesuschrist.org/tools/help/officers-sustained-form?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/officers-sustained-form?lang=eng>
 - I can handle core membership record tasks: create membership records, prepare child record forms before blessings, and record baptisms and confirmations for children who are members of record.
-  https://www.churchofjesuschrist.org/tools/help/create-a-membership-record?lang=eng
-  https://www.churchofjesuschrist.org/tools/help/record-a-baptism-and-confirmation-for-a-child-who-is-a-member-of-record?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/create-a-membership-record?lang=eng>
+  <https://www.churchofjesuschrist.org/tools/help/record-a-baptism-and-confirmation-for-a-child-who-is-a-member-of-record?lang=eng>
 - I can move membership records out correctly, follow the stake and area additional guidelines before using the Finding Lost Members report, and handle move restrictions with proper authorization.
-  https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng
-  https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng>
+  <https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng>
 - I know retention and confidentiality expectations, never share my password, and can explain basic "what to destroy and when" requirements.
-  https://www.churchofjesuschrist.org/tools/help/retention-of-records?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/retention-of-records?lang=eng>
 - I can record donations with a bishopric member under the companionship principle and review the monthly financial statement with the bishop.
-  https://www.churchofjesuschrist.org/tools/help/record-donations?lang=eng
-  https://www.churchofjesuschrist.org/tools/help/the-financial-statement-for-wards-and-stakes?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/record-donations?lang=eng>
+  <https://www.churchofjesuschrist.org/tools/help/the-financial-statement-for-wards-and-stakes?lang=eng>
 - I can perform tithing declaration LCR procedures on the official schedule: begin on or after September 1, finalize by December 15, tax statements before January 31.
-  https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng>
 - I know the membership audit is semiannual, completed by June 15 and December 15, and my part in correcting exceptions.
-  https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng
+  <https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng>
 - I know where to get help: Help Center first, stake clerk, then Help, then Contact Us, in LCR, with the Tech Forum on the techa mirror as unofficial peer help while it lasts.
-  https://www.churchofjesuschrist.org/tools/help/
+  <https://www.churchofjesuschrist.org/tools/help/>
 
 ---
 
@@ -618,9 +618,9 @@ This table is what **Citrus Ridge Florida Stake** uses to help new ward clerks a
 
 ### Official references for the calendar dates
 
-- Quarterly Report, before the 15th after quarter end: https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng
-- Tithing declaration, September 1 start and December 15 finalization, tax statements before January 31: https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng
-- Financial audits, submitted by March 15 and September 15: https://www.churchofjesuschrist.org/tools/help/when-to-conduct-audits?lang=eng
-- Membership audit, semiannual, completed by June 15 and December 15: https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng
-- Missionary finances, regular balance review and end-of-service settlement: https://www.churchofjesuschrist.org/tools/help/missionary-finances?lang=eng
-- Unit History tool, stories through the year: https://unithistory.churchofjesuschrist.org/
+- Quarterly Report, before the 15th after quarter end: <https://www.churchofjesuschrist.org/tools/help/quarterly-report?lang=eng>
+- Tithing declaration, September 1 start and December 15 finalization, tax statements before January 31: <https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng>
+- Financial audits, submitted by March 15 and September 15: <https://www.churchofjesuschrist.org/tools/help/when-to-conduct-audits?lang=eng>
+- Membership audit, semiannual, completed by June 15 and December 15: <https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng>
+- Missionary finances, regular balance review and end-of-service settlement: <https://www.churchofjesuschrist.org/tools/help/missionary-finances?lang=eng>
+- Unit History tool, stories through the year: <https://unithistory.churchofjesuschrist.org/>
