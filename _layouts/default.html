@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <style>
     :root { color-scheme: light dark; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -108,6 +108,7 @@
       {% if page.url != '/' %}
         <a href="{{ site.baseurl }}/readiness-guide.html">Readiness Guide</a>
         <a href="{{ site.baseurl }}/training-follow-up.html">Training Follow-Up</a>
+        <a href="{{ site.baseurl }}/official-resources.html">Official Resources</a>
       {% endif %}
     </nav>
 
