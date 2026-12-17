@@ -1,4 +1,4 @@
-# LDS Clerks
+# Ward and Stake Clerk Training
 
 Training handouts for **ward clerks** and the **stake clerks** who train them.
 
@@ -6,14 +6,17 @@ Training handouts for **ward clerks** and the **stake clerks** who train them.
 
 ## Guides
 
-- [Readiness Guide](readiness-guide.md) — give when a clerk is newly called
-- [Training Follow-Up](training-follow-up.md) — give a few weeks into service
+- [Readiness Guide](readiness-guide.md): give when a clerk is newly called
+- [Training Follow-Up](training-follow-up.md): give a few weeks into service
+- [Official Resources, Classified](official-resources.md): current official handbook chapters and Help Center articles for ward and stake clerks, in eight categories, checked December 17, 2026
 
 ## Authority
 
-Not an official publication of The Church of Jesus Christ of Latter-day Saints. Follow the [General Handbook](https://www.churchofjesuschrist.org/study/manual/general-handbook) first. Where the handbook is silent, or stake/area/Church leaders say otherwise, follow that.
+Not an official publication of The Church of Jesus Christ of Latter-day Saints. Follow the [General Handbook](https://www.churchofjesuschrist.org/study/manual/general-handbook) first. Where the handbook is silent, or stake, area, or Church leaders say otherwise, follow that.
 
-Some sections describe what **Citrus Ridge Florida Stake** does as one example — your stake may do things differently. Ask your stake clerk.
+Some sections describe what **Citrus Ridge Florida Stake** does as one example. Your stake may do things differently. Ask your stake clerk.
+
+Note: TechWiki and the Tech Forum were decommissioned December 15, 2026. Old wiki and forum links in earlier versions of these handouts no longer work. Use the Help Center links in the guides.
 
 ## Local development
 
@@ -34,6 +37,6 @@ Push to GitHub:
 git push -u origin main
 ```
 
-Then in the repo: **Settings → Pages → Deploy from branch → `main` / `/ (root)`**.
+Then in the repo: **Settings, Pages, Deploy from branch, `main` / `/ (root)`**.
 
 The site will be live at https://walkingriver.github.io/lds-clerks/ in a minute or two.
