@@ -27,4 +27,4 @@ Practical handouts for **new ward clerks** and the **stake clerks** who train th
 
 - **Stake clerks:** share or print the readiness guide at set-apart or first training; schedule a follow-up using the second guide; meet new ward clerks soon after they are called and all ward clerks at least twice a year (General Handbook 33.3.2.2).
 - **Ward clerks:** work through the readiness guide in order; bookmark the official links; use the follow-up with your stake clerk.
-- **Everyone:** when instructions conflict, the Church's materials win. Note that TechWiki and the Tech Forum were decommissioned December 15, 2026. Use the Help Center instead of old wiki or forum links.
+- **Everyone:** when instructions conflict, the Church's materials win. Note that TechWiki and the Tech Forum were announced for decommissioning December 15, 2026. The main tech links now redirect, but the techa mirror still worked when checked December 17, 2026. Use the Help Center first and treat the forum and wiki as unofficial peer help that may disappear.

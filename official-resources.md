@@ -9,7 +9,7 @@ title: Official Resources, Classified
 
 Checked December 17, 2026, against official Church sources. Two things changed recently and affect older handouts:
 
-- **TechWiki and the Tech Forum were decommissioned December 15, 2026.** Their content moved to the Help Center. Old `tech.churchofjesuschrist.org/wiki/...` and forum links no longer reach those articles. Migrated articles now live under `https://www.churchofjesuschrist.org/tools/help/wiki/...`.
+- **TechWiki and the Tech Forum were announced for decommissioning December 15, 2026**, and their content moved to the Help Center. Checked December 17, 2026: the main `tech.churchofjesuschrist.org/wiki/...` and forum links redirect to a generic Technology Specialist Training page, but the `techa.churchofjesuschrist.org` mirror still serves the wiki and the forum, with forum posts as recent as December 16. Migrated articles live under `https://www.churchofjesuschrist.org/tools/help/wiki/...`. Treat techa as unofficial peer help that may disappear at any time, and the Help Center as the authoritative source.
 - **Member Tools and Leader and Clerk Resources (LCR) will both be renamed "Member and Leader Tools" in 2027**, according to the official About Member Tools article. Expect menus and help articles to change names.
 
 There is an official *My Calling as a Ward Clerk* manual and a *My Calling as a Technology Specialist* manual. No *My Calling* manual was found for stake clerk, assistant clerk, assistant clerk-finance, assistant clerk-membership, or executive secretary. For those callings the official path is General Handbook chapters 6, 7, 33, and 34, the Help Center "Getting Started" presentations, and the task articles below. Finance and membership are assignments of assistant clerks, not separate callings with their own manuals.
@@ -148,4 +148,7 @@ Use this order when you are stuck:
 - [Leader and Clerk Resources (LCR) Frequently Asked Questions](https://www.churchofjesuschrist.org/tools/help/leader-and-clerk-resources-lcr-frequently-asked-questions?lang=eng)
 - [Global Services Department, Meetinghouse Support](https://www.churchofjesuschrist.org/tools/help/wiki/global-services-department-meetinghouse-support?lang=eng)
 
-The old Tech Forum peer-to-peer route no longer exists. Do not send members or leaders there.
+Peer-to-peer help, unofficial: the Tech Forum and TechWiki were announced for decommissioning December 15, 2026. The main tech.churchofjesuschrist.org links now redirect to a training page, but the techa mirror still worked when checked December 17, 2026, with forum posts from December 16. Use it for peer insight only, then confirm in the Help Center. It may disappear at any time.
+
+- [Tech Forum, techa mirror](https://techa.churchofjesuschrist.org/forum/)
+- [TechWiki, techa mirror](https://techa.churchofjesuschrist.org/wiki/Main_Page)

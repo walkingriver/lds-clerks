@@ -108,7 +108,7 @@ Know: CDOL is a directory used by authorized priesthood leaders and clerks to fi
 Official reference: CDOL
 https://cdol.churchofjesuschrist.org/cdol/
 
-Note: older handouts linked a TechWiki article about CDOL. TechWiki was decommissioned December 15, 2026, and that link no longer reaches the article. Link CDOL itself.
+Note: older handouts linked a TechWiki article about CDOL at tech.churchofjesuschrist.org. That hostname now redirects to a training page. The techa mirror still served the wiki when checked December 17, 2026, but TechWiki content may not reflect official Church information, so link CDOL itself first: https://techa.churchofjesuschrist.org/wiki/CDOL
 
 ### D. CNM (Church Network Manager)
 
@@ -127,6 +127,9 @@ https://meet.churchofjesuschrist.org
 Official reference: "Church Zoom License"
 https://www.churchofjesuschrist.org/tools/help/wiki/church-zoom-license?lang=eng
 
+Unofficial how-to, still working on the techa mirror when checked December 17, 2026: "Meet-Portal Events Section and Live Watch Page" (TechWiki)
+https://techa.churchofjesuschrist.org/wiki/index.php?title=Using_Meet_Portal
+
 #### Zoom accounts and approved streaming (use Church-provided Zoom)
 
 Know: There is one Church-provided Zoom license for each stake, ward, branch, mission, and district. The stake technology specialist acquires and manages the licenses through the Meet Portal, and the specialist's calling must be recorded in LCR first. For ward account details, contact your stake technology specialist. If the specialist cannot access what is needed, contact your stake clerk so the calling and access are corrected in LCR.
@@ -135,6 +138,9 @@ Know: When streaming local meetings, use the Church-provided Zoom webinar setup 
 
 Official reference: "Church Zoom License"
 https://www.churchofjesuschrist.org/tools/help/wiki/church-zoom-license?lang=eng
+
+Unofficial FAQ, still working on the techa mirror when checked December 17, 2026: "Zoom FAQ" (TechWiki)
+https://techa.churchofjesuschrist.org/wiki/Zoom_FAQ
 
 #### What not to stream or record (ordinances and sacrament meeting)
 
@@ -166,11 +172,17 @@ https://www.churchofjesuschrist.org/media/collection/broadcasts?lang=eng
 Official reference: "Gospel Stream"
 https://www.churchofjesuschrist.org/learn/gospel-stream-mobile-and-ott-app?lang=eng
 
-### G. Where to get help (the Tech Forum is gone)
+### G. Technical forums for peer-to-peer help, and where to get official help
 
-Know: Older handouts pointed clerks to the technical forums at `tech.churchofjesuschrist.org` for peer-to-peer help. The Tech Forum and TechWiki were decommissioned December 15, 2026, and their content moved to the Help Center. Do not send leaders there.
+Know: When official help articles do not match your situation, the Tech Forum provides technical forums where other leaders and technology users share troubleshooting experience and workarounds, including clerk, finance, membership, and meetinghouse technology forums. Use it for peer insight, then go back to the official Help Center when you need the authoritative answer. Forum posts are not Church policy, and specific financial or membership information does not belong there.
 
-Know the current order: Help Center article for the task first, then your stake clerk, then Help, then Contact Us, inside LCR for Church support.
+Know the status, checked December 17, 2026: the Tech Forum and TechWiki were announced for decommissioning December 15, 2026, and their content moved to the Help Center. The main `tech.churchofjesuschrist.org/forum/` and wiki links now redirect to a generic Technology Specialist Training page. The `techa.churchofjesuschrist.org` mirror still serves the forum and wiki, with forum posts as recent as December 16, 2026. Use the techa links below while they last, and expect them to disappear.
+
+Unofficial peer help, techa mirror:
+https://techa.churchofjesuschrist.org/forum/
+https://techa.churchofjesuschrist.org/wiki/Main_Page
+
+Know the official order: Help Center article for the task first, then your stake clerk, then Help, then Contact Us, inside LCR for Church support.
 
 Official reference: Help Center
 https://www.churchofjesuschrist.org/tools/help/
@@ -226,7 +238,7 @@ https://www.churchofjesuschrist.org/tools/help/record-a-new-bishop?lang=eng
 
 Know: Every ward completes and submits the **Quarterly Report** to Church headquarters. Attendance and ministering interviews are recorded in Member Tools or LCR, and the Quarterly Report automatically fills in the corresponding portions.
 
-Know: You review the report with the bishop and submit it **before the 15th** of the month following the end of each quarter (Handbook 33.5.1.3). The stake presidency may review ward reports. There is no separate stake Quarterly Report submission.
+Know: You review the report with the bishop and submit it **before the 15th** of the month following the end of each quarter (Handbook 33.5.1.3). The stake presidency may review ward reports. There is no separate stake Quarterly Report submission. Local margin: the Citrus Ridge calendar puts Quarterly Report work in March, June, September, and December, the last month of the quarter, so the report is substantially done before the official deadline month starts.
 
 ### 5.2 Understand how sacrament meeting attendance connects to the Quarterly Report
 
@@ -312,7 +324,9 @@ https://www.churchofjesuschrist.org/tools/help/information-required-to-create-a-
 
 Know: When members intend to move, ward leaders, ministering brothers or sisters, and clerks obtain forwarding addresses. The clerk moves the record when the members actually move, and may request the records of members moving in if the previous ward has not sent them (Handbook 33.6.4).
 
-Know: If you cannot find where a member moved, the record goes to the **Finding Lost Members** list in LCR. Elders quorum and Relief Society leaders review that list regularly and use available resources to locate members. The ward council and missionaries may assist. If the member is found, move the record to the correct ward. Only after all finding resources are exhausted do you obtain the bishop's approval to return the record to Church headquarters, the address unknown file.
+Know the official process: if you cannot find where a member moved, the record goes to the **Finding Lost Members** list in LCR. Elders quorum and Relief Society leaders review that list regularly and use available resources to locate members. The ward council and missionaries may assist. If the member is found, move the record to the correct ward. Only after all finding resources are exhausted do you obtain the bishop's approval to return the record to Church headquarters, the address unknown file (Handbook 33.6.4).
+
+Know the local restriction: in Citrus Ridge Stake, and in this area, we do **not** use the Finding Lost Members report as-is. This is an unofficial stake and area restriction, not handbook policy, created because of local abuse of the report and bugs in it. Our additional guidelines are in section 7.4 below. Follow them here, and ask your stake clerk before putting any record on that report.
 
 Know: The Church provides rules for records temporarily away from home. If a member moves from the ward for more than three months, move the record to the new ward, unless the member intends to return after temporary or seasonal employment or schooling that may last longer. Absence under three months with plans to return: keep the record. Special categories include out-of-unit records, full-time missionaries, young single adults, hospitals and care facilities, and military service (33.6.4 through 33.6.11).
 
@@ -346,9 +360,11 @@ FYI: the monthly review and agenda items are local practice, not a handbook requ
 
 ---
 
-### 7.4 Finding Lost Members (LCR report)
+### 7.4 Finding Lost Members (LCR report), with stake and area additional guidelines
 
-Know: Records on the Finding Lost Members list remain assigned to the ward, but they do not appear in member lists or reports and are not included in ward statistics. They do appear on the Finding Lost Members report itself, which is how elders quorum and Relief Society leaders review them.
+Know: Records on the Finding Lost Members list remain assigned to the ward, but they do not appear in member lists or reports and are not included in ward statistics. They do appear on the Finding Lost Members report itself, which is how elders quorum and Relief Society leaders review them under the official process.
+
+**Unofficial stake and area restriction, read this before using the report:** we do not want clerks here using the Finding Lost Members report as-is. Local abuse of the report, and bugs in it, led the stake and area to add guidelines on top of the handbook process. These guidelines are local direction for our units, not Church-wide policy. Your stake may do things differently, so ask your stake clerk. In this stake, follow the additional guidelines below even where they are stricter than the handbook sequence.
 
 When a member moves out and a new address is not provided, follow each of these steps to obtain the member's new address before the record is returned to Church headquarters:
 
@@ -357,7 +373,13 @@ When a member moves out and a new address is not provided, follow each of these 
 3. Contact the occupant of the member's last known address.
 4. Obtain the bishop's approval to return the record to Church headquarters.
 
-Know the handbook sequence: the record goes on the Finding Lost Members list when you cannot find where the member moved, leaders work the list, and return to headquarters is the last step after resources are exhausted and the bishop approves. Do not skip the list, and do not return records early to clean up a report.
+Additional guidelines for this stake and area (unofficial local restriction):
+
+- Do not place a member on the Finding Lost Members report until you have exhausted the steps above. Members on this report effectively vanish from view: they are not counted as members of the ward and do not appear in member lists, reports, or statistical reports, so anyone who might help find them, such as missionaries and ministers, cannot see their records.
+- Keep the record visible in the ward while you work the steps, so leaders, ministers, and missionaries can still help locate the person.
+- Only after the steps are completed, and the bishop has authorized moving the record to Church headquarters' address unknown file, should the record go on the report and be returned.
+- Do not use the report to clean up ward lists or statistics. That is the abuse this restriction exists to stop.
+- If you are unsure whether a record belongs on the report, ask your stake clerk first.
 
 Obviously, if you find them, the clerk should move their record to the appropriate ward and update their address, as appropriate. Moving records to the correct ward is always better than leaving them lost.
 
@@ -503,7 +525,7 @@ https://www.churchofjesuschrist.org/tools/help/auditing-the-stake?lang=eng
 
 Know: Twice each year the **stake clerk or an assistant stake clerk ensures** that a membership record audit is conducted in each ward using LCR, completed by **June 15 and December 15** (Handbook 33.6.19). The stake president may call others experienced in membership record keeping to assist. Ward clerks support the audit, make sure membership information and ordinances are complete, and correct exceptions promptly. Help Center guidance is to resolve exceptions within 30 days of submitting.
 
-Know: Older material calling this an annual audit due June 30 is outdated. May and November in the calendar below are local preparation months, not due dates.
+Know: Older material calling this an annual audit due June 30 is outdated. May and November in the calendar below are the Citrus Ridge local target months, set about a month ahead of the official June 15 and December 15 completion dates to leave margin for correcting exceptions. Work to May and November here; June 15 and December 15 are the last possible days, not the plan.
 
 Official reference: "Membership Audit"
 https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng
@@ -551,7 +573,7 @@ https://unithistory.churchofjesuschrist.org/
 - I can handle core membership record tasks: create membership records, prepare child record forms before blessings, and record baptisms and confirmations for children who are members of record.
   https://www.churchofjesuschrist.org/tools/help/create-a-membership-record?lang=eng
   https://www.churchofjesuschrist.org/tools/help/record-a-baptism-and-confirmation-for-a-child-who-is-a-member-of-record?lang=eng
-- I can move membership records out correctly, work the Finding Lost Members list in handbook order, and handle move restrictions with proper authorization.
+- I can move membership records out correctly, follow the stake and area additional guidelines before using the Finding Lost Members report, and handle move restrictions with proper authorization.
   https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng
   https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng
 - I know retention and confidentiality expectations, never share my password, and can explain basic "what to destroy and when" requirements.
@@ -563,14 +585,16 @@ https://unithistory.churchofjesuschrist.org/
   https://www.churchofjesuschrist.org/tools/help/conduct-tithing-declaration?lang=eng
 - I know the membership audit is semiannual, completed by June 15 and December 15, and my part in correcting exceptions.
   https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng
-- I know where to get help now that the Tech Forum is gone: Help Center, stake clerk, then Help, then Contact Us, in LCR.
+- I know where to get help: Help Center first, stake clerk, then Help, then Contact Us, in LCR, with the Tech Forum on the techa mirror as unofficial peer help while it lasts.
   https://www.churchofjesuschrist.org/tools/help/
 
 ---
 
 ## Citrus Ridge stake service calendar (example, your stake may differ)
 
-This table is what **Citrus Ridge Florida Stake** uses to help new ward clerks avoid last-minute issues. It is **not** handbook policy. Rows marked **(local)** are local operational practice. Rows with a date in bold are official due dates from the handbook or Help Center. **Ask your stake clerk** what your stake expects, and follow the handbook and your leaders' direction when they differ from this list.
+This table is what **Citrus Ridge Florida Stake** uses to help new ward clerks avoid last-minute issues. It is **not** handbook policy. Rows marked **(local)** are local operational practice. Dates in bold are official due dates from the handbook or Help Center.
+
+**Some Citrus Ridge deadlines are intentionally earlier than the official due date.** That margin is deliberate: it leaves room for errors, corrections, bishop and stake review, and the clerk who gets sick the week something is due. Where a row gives a local target month and an official date, work to the local target and treat the official date as the last possible day, not the plan. **Ask your stake clerk** what your stake expects, and follow the handbook and your leaders' direction when they differ from this list.
 
 ### Month-by-month checklist
 
@@ -578,17 +602,17 @@ This table is what **Citrus Ridge Florida Stake** uses to help new ward clerks a
 | --- | --- |
 | **Every Month** | Review the **Unit Financial Statement** with the bishop (official, monthly). Review **Unit History** stories from the past month (local cadence; clerks coordinate collection through the year). Review the **Members Moved In** report (local). |
 | **January** | Print and distribute official tax or annual summary statements **before January 31**. Update meeting times for the new year in LCR if they changed (official January action; December preparation is local). Stake files **1099s** in January if applicable; ward clerks report payee information to the stake by year end (confirm roles and dates in the current annual tax notice). Review missionaries coming home in the next 2 to 3 months and share a balance report with their families (local cadence; official duty is to review balances regularly and share them with those responsible). |
-| **February** | Prepare and complete financial audit work for the year-end audit, submitted by **March 15**. |
-| **March** | Prepare and submit the Quarterly Report **before April 15**. |
+| **February** | **Local target: complete financial audit work in February**, ahead of the official year-end audit submission date of **March 15**, to leave margin for exceptions and signatures. |
+| **March** | **Local target: prepare the Quarterly Report in March** and submit it as soon as the quarter closes, ahead of the official deadline of **before April 15**. |
 | **April** | Review missionaries coming home in the next 2 to 3 months; share a balance report with their families (local cadence). |
-| **May** | Prepare for the semiannual **membership audit**, completed by **June 15**. The stake clerk or an assistant ensures it is conducted in each ward. Review missionaries coming home in the next 2 to 3 months; share a balance report with their families (local cadence). |
-| **June** | Complete the membership audit by **June 15** and correct exceptions promptly. Prepare and submit the Quarterly Report **before July 15**. |
+| **May** | **Local target: complete the semiannual membership audit in May**, ahead of the official **June 15** completion date, to leave margin for correcting exceptions. The stake clerk or an assistant ensures it is conducted in each ward. Review missionaries coming home in the next 2 to 3 months; share a balance report with their families (local cadence). |
+| **June** | Membership audit official completion date **June 15** (local target was May). Correct any remaining exceptions promptly. **Local target: prepare the Quarterly Report in June**, ahead of the official deadline of **before July 15**. |
 | **July** | Review missionaries coming home in the next 2 to 3 months; share a balance report with their families (local cadence). |
-| **August** | Prepare and complete financial audit work for the midyear audit, submitted by **September 15**. Request organizational budget requests for the following year (local timing; the handbook says begin well before the year). |
-| **September** | Tithing declaration may begin **on or after September 1**. Prepare and submit the Quarterly Report **before October 15**. Order curriculum materials and emblems only as that year's official instructions direct (local reminder; ordering windows change by year, and children and youth emblems changed in January 2027, so check current instructions instead of assuming a September order). |
-| **October** | Review missionaries coming home in the next 2 to 3 months; share a balance report with their families (local cadence). Compile organizational budget requests for the following year (local timing). Continue tithing declaration. |
-| **November** | Prepare for the semiannual **membership audit**, completed by **December 15**. Prepare and enter new annual budget allocations for the following year (local timing; the headquarters budget allowance is allocated quarterly). |
-| **December** | Complete the membership audit by **December 15**. Finalize all tithing declaration statuses **by December 15**. Prepare and submit the Quarterly Report **before January 15**. Review budget expenses for **1099** payee reporting to the stake (confirm in the current annual tax notice). Prepare a list of young men and young women turning 18 next year (local planning only; transition at 18 to 19 is individualized with parents and the bishop, not an automatic January transfer). Zero missionary accounts when each missionary's service ends and final settlement is made, whenever that falls in the year. |
+| **August** | **Local target: complete financial audit work in August**, ahead of the official midyear audit submission date of **September 15**, to leave margin for exceptions and signatures. Request organizational budget requests for the following year (local timing; the handbook says begin well before the year). |
+| **September** | Tithing declaration may begin **on or after September 1**. **Local target: prepare the Quarterly Report in September**, ahead of the official deadline of **before October 15**. Order curriculum materials and emblems only as that year's official instructions direct (local reminder; ordering windows change by year, and children and youth emblems changed in January 2027, so check current instructions instead of assuming a September order). |
+| **October** | Review missionaries coming home in the next 2 to 3 months; share a balance report with their families (local cadence). Compile organizational budget requests for the following year (local timing). Tithing declaration should be well underway locally by October (official window opens September 1, statuses finalize by **December 15**), so December is for finishing, not starting. |
+| **November** | **Local target: complete the semiannual membership audit in November**, ahead of the official **December 15** completion date, to leave margin for correcting exceptions. Prepare and enter new annual budget allocations for the following year (local timing; the headquarters budget allowance is allocated quarterly). |
+| **December** | Membership audit official completion date **December 15** (local target was November). Finalize all tithing declaration statuses **by December 15**. **Local target: prepare the Quarterly Report in December**, ahead of the official deadline of **before January 15**. Review budget expenses for **1099** payee reporting to the stake (confirm in the current annual tax notice). Prepare a list of young men and young women turning 18 next year (local planning only; transition at 18 to 19 is individualized with parents and the bishop, not an automatic January transfer). Zero missionary accounts when each missionary's service ends and final settlement is made, whenever that falls in the year. |
 
 ### Official references for the calendar dates
 

@@ -16,7 +16,7 @@ Not an official publication of The Church of Jesus Christ of Latter-day Saints. 
 
 Some sections describe what **Citrus Ridge Florida Stake** does as one example. Your stake may do things differently. Ask your stake clerk.
 
-Note: TechWiki and the Tech Forum were decommissioned December 15, 2026. Old wiki and forum links in earlier versions of these handouts no longer work. Use the Help Center links in the guides.
+Note: TechWiki and the Tech Forum were announced for decommissioning December 15, 2026, and their content moved to the Help Center. The main tech.churchofjesuschrist.org wiki and forum links now redirect to a training page, but the techa.churchofjesuschrist.org mirror still served the wiki and forum when checked December 17, 2026. The guides link the Help Center first and the techa mirror second, labeled unofficial, because it may disappear at any time.
 
 ## Local development
 

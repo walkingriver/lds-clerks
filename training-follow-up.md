@@ -33,7 +33,7 @@ Check each item below as "done" only when you have successfully performed it you
    https://www.churchofjesuschrist.org/tools/help/record-a-baptism-and-confirmation-for-a-child-who-is-a-member-of-record?lang=eng
    https://www.churchofjesuschrist.org/tools/help/prepare-ordinance-certificates?lang=eng
 
-4. Move records out: I understand the correct approach when members move, including the address-search expectations, the Finding Lost Members list, bishop approval before returning a record to Church headquarters, and handling of temporary absences.
+4. Move records out: I understand the correct approach when members move, including the address-search expectations, the unofficial stake and area restriction on using the Finding Lost Members report as-is, bishop approval before returning a record to Church headquarters, and handling of temporary absences.
    Official reference: https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng
 
 5. Move restrictions (authorization): I understand when a move restriction is appropriate, that the bishop or an authorized clerk places it, and that the leader who placed it authorizes its removal.
@@ -57,7 +57,7 @@ Check each item below as "done" only when you have successfully performed it you
 10. Membership audit: I know the membership audit is semiannual, completed by June 15 and December 15, ensured by the stake clerk or an assistant, and that exceptions are corrected promptly.
     Official reference: https://www.churchofjesuschrist.org/tools/help/membership-audit?lang=eng
 
-11. Getting help: I know the Tech Forum and TechWiki were decommissioned December 15, 2026, and I use the Help Center first, then my stake clerk, then Help, then Contact Us, inside LCR.
+11. Getting help: I use the Help Center first, then my stake clerk, then Help, then Contact Us, inside LCR. I know the Tech Forum and TechWiki were announced for decommissioning December 15, 2026, the main tech links redirect, and the techa mirror still worked December 17, 2026 as unofficial peer help that may disappear.
     Official reference: https://www.churchofjesuschrist.org/tools/help/
 
 ## 3) Risk and friction log (what to improve)
