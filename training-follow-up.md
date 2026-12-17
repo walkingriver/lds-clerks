@@ -36,7 +36,7 @@ Check each item below as "done" only when you have successfully performed it you
 4. Move records out: I understand the correct approach when members move, including the address-search expectations, the unofficial stake and area restriction on using the Finding Lost Members report as-is, bishop approval before returning a record to Church headquarters, and handling of temporary absences.
    Official reference: https://www.churchofjesuschrist.org/tools/help/move-records-out?lang=eng
 
-5. Move restrictions (authorization): I understand when a move restriction is appropriate, that the bishop or an authorized clerk places it, and that the leader who placed it authorizes its removal.
+5. Move restrictions (authorization): I understand when a move restriction is appropriate, that the bishop or a clerk with the bishop's authorization places and removes it, and that the current bishop of the unit that placed it authorizes removal if that bishop has since been released.
    Official reference: https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng
 
 6. Confidentiality and retention: I can explain how long records should be retained, what "destroy so they cannot be reconstructed" means in practice, why I never share my Church password, and why membership and financial information does not go on shared computers.

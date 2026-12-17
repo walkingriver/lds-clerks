@@ -146,7 +146,7 @@ https://techa.churchofjesuschrist.org/wiki/Zoom_FAQ
 
 Know: Streams are limited by Church policy, and the rules sit in three places:
 
-- The bishop authorizes livestreaming sacrament meetings, baptismal services, funerals, and other ward meetings. The stake president authorizes stake conference and other stake meetings (Handbook 29.7).
+- The bishop authorizes livestreaming sacrament meetings, funerals, and other ward meetings. The stake president authorizes stake conference and other stake meetings (Handbook 29.7). Streaming an ordinance itself, such as a baptism, is narrower: when a close family member is not able to attend in person, the bishop or stake president may authorize streaming the ordinance to that person (38.2.3). In-person attendance is preferred.
 - A livestream of a sacrament meeting must not include the administration of the sacrament. Pause the stream during the sacrament and restart it after (38.2.3).
 - No one should take photographs or make video recordings of sacrament meetings or stake conferences (29.8), or of ordinances, blessings, or baptismal services (38.2.2).
 - Stream recordings of ward and stake meetings, and of ordinances, should be deleted within one day after the meeting (29.7, 38.2.3).
@@ -157,7 +157,7 @@ Official reference: General Handbook chapter 29, Meetings in the Church (29.7 st
 https://www.churchofjesuschrist.org/study/manual/general-handbook/29-meetings-in-the-church?lang=eng
 
 Official reference: General Handbook chapter 38, Church Policies and Guidelines (38.2.2, 38.2.3)
-https://www.churchofjesuschrist.org/study/eng/manual/general-handbook/38-church-policies-and-guidelines
+https://www.churchofjesuschrist.org/study/manual/general-handbook/38-church-policies-and-guidelines?lang=eng
 
 ### F. Broadcasts (broadcasts.ChurchofJesusChrist.org) for viewing
 
@@ -264,9 +264,9 @@ https://www.churchofjesuschrist.org/tools/help/quarterly-report-line-description
 
 ### 6.1 Understand "members of record"
 
-Know: Members of record include people who have been baptized and confirmed, children under age 9 who have been blessed but not baptized, unblessed children under age 9 when at least one parent or grandparent is a Church member and both parents give permission, and persons who are not accountable because of intellectual disabilities, regardless of age (Handbook 33.6.2).
+Know: Members of record include people who have been baptized and confirmed, children under age 9 who have been blessed but not baptized, unblessed children under age 9 when at least one parent or grandparent is a Church member and both parents give permission (if only one parent has legal custody, that parent's permission is sufficient), and persons who are not accountable because of intellectual disabilities, regardless of age (Handbook 33.6.2).
 
-Know: A person age 9 or older with a record who has not been baptized and confirmed is not a member of record. The ward keeps the record until age 18, when the bishop cancels it if the person chooses not to be baptized, with stake president permission.
+Know: A person age 9 or older with a record who has not been baptized and confirmed is not a member of record, except a person who is not accountable because of an intellectual disability, who is a member of record regardless of age. For others, the ward keeps the record until age 18, when the bishop cancels it if the person chooses not to be baptized, with stake president permission. Records of those who have not been baptized because of an intellectual disability are not canceled unless requested by the person or a legal guardian, including a parent (33.6.2).
 
 ### 6.2 Complete membership records after baptism and confirmation
 
@@ -328,11 +328,11 @@ Know the official process: if you cannot find where a member moved, the record g
 
 Know the local restriction: in Citrus Ridge Stake, and in this area, we do **not** use the Finding Lost Members report as-is. This is an unofficial stake and area restriction, not handbook policy, created because of local abuse of the report and bugs in it. Our additional guidelines are in section 7.4 below. Follow them here, and ask your stake clerk before putting any record on that report.
 
-Know: The Church provides rules for records temporarily away from home. If a member moves from the ward for more than three months, move the record to the new ward, unless the member intends to return after temporary or seasonal employment or schooling that may last longer. Absence under three months with plans to return: keep the record. Special categories include out-of-unit records, full-time missionaries, young single adults, hospitals and care facilities, and military service (33.6.4 through 33.6.11).
+Know: The Church provides rules for records temporarily away from home. If a member moves from the ward for more than three months, move the record to the new ward, unless the member intends to return after temporary or seasonal employment or schooling that may last longer. Absence under three months with plans to return: keep the record. Special categories include out-of-unit records, full-time missionaries, young single adults, hospitals and care facilities, and military service (33.6.4 through 33.6.11). One specific rule overrides the general schooling exception: if a young single adult plans to attend a ward temporarily, for example while attending school, the membership record is kept in the ward he or she attends, not the home ward (33.6.7). With the member's permission, the family ward clerk may create an out-of-unit record.
 
 ### 7.2 Place or remove a move restriction (authorization required)
 
-Know: If a member moves while formal membership restrictions or another serious concern is pending, the bishop or an authorized clerk may place a move restriction in LCR. The record will not move until the priesthood leader who placed the restriction authorizes its removal (Handbook 33.6.15).
+Know: If a member moves while formal membership restrictions or another serious concern is pending, the bishop, or the ward clerk with the bishop's authorization, may place a move restriction in LCR. The record will not move until removal is authorized by the priesthood leader who placed the restriction (Handbook 33.6.15), which in practice means the current bishop of the unit that placed it, so a released bishop does not block removal. A clerk removes it only with that bishop's authorization. Restrictions placed by Church headquarters for administrative purposes are removed through the Global Services Department.
 
 Official reference: "Place or Remove a Move Restriction"
 https://www.churchofjesuschrist.org/tools/help/place-or-remove-a-move-restriction?lang=eng
@@ -486,7 +486,7 @@ https://www.churchofjesuschrist.org/tools/help/the-financial-statement-for-wards
 
 ## 8B) Weekly finance basics (donations, expenses, budget, missionary funds)
 
-Know: Only the bishop and his counselors receive tithing and other offerings. Clerks do not receive them, and neither do spouses or family members. Aaronic Priesthood holders may gather fast offerings when authorized (Handbook 34.3, 34.5). Recording and depositing follow the companionship principle: a bishopric member and a clerk together, deposits the same day or the next business day, and funds are never left in the meetinghouse overnight. There are no local bank accounts and no petty cash. Contributions cannot be refunded.
+Know: Only the bishop and his counselors receive tithing and other offerings. Clerks do not receive them, and neither do spouses or family members. Aaronic Priesthood holders may gather fast offerings when authorized (Handbook 34.3, 34.5). Recording and depositing follow the companionship principle: two persons actively involved, a bishopric member and a clerk or two bishopric members if a clerk is unavailable (Handbook 34.5.1), deposits the same day or the next business day, and funds are never left in the meetinghouse overnight. There are no local bank accounts and no petty cash. Contributions cannot be refunded.
 
 Know: Bishoprics and clerks review **Sacred Funds, Sacred Responsibilities** at least once a year.
 
@@ -543,7 +543,7 @@ Know: The stake clerk is a member of the stake council, works under the stake pr
 
 Know: The finance-assigned stake clerk or assistant records and deposits funds with a stake presidency member, reviews the financial statement monthly, helps prepare the annual stake budget, verifies each ward submitted its tithing declaration report, participates in financial audits and corrective action, and assists bishoprics with training ward clerks (34.1.2). The stake clerk ensures the semiannual membership audit in each ward (33.6.19) and meets new ward clerks soon after they are called and all ward clerks at least twice a year (33.3.2.2).
 
-Know: Temple recommend activation is a stake function. A stake presidency member or a stake clerk activates recommends in LCR (Handbook 26). Interviewing, issuing, and signing recommends belong to the stake presidency and bishopric, not the clerk.
+Know: Who activates a temple recommend in LCR depends on the type. A bishopric member or the branch president activates proxy baptism and confirmation recommends for unendowed members (Handbook 26.3.1). In a stake, a stake presidency member or a stake clerk activates endowed members' recommends (26.3.2). Interviewing, issuing, and signing recommends belong to the stake presidency and bishopric, not the clerk.
 
 Official reference: "Activate or Change the Status of Temple Recommends"
 https://www.churchofjesuschrist.org/tools/help/activate-or-change-the-status-of-temple-recommends?lang=eng
