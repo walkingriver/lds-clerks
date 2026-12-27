@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -104,18 +104,33 @@
 <body>
   <div class="container">
     <nav>
-      <a href="{{ site.baseurl }}/">{{ site.title }}</a>
-      {% if page.url != '/' %}
-        <a href="{{ site.baseurl }}/readiness-guide.html">Readiness Guide</a>
-        <a href="{{ site.baseurl }}/training-follow-up.html">Training Follow-Up</a>
-        <a href="{{ site.baseurl }}/official-resources.html">Official Resources</a>
+      {% if page.lang == 'es' %}
+        <a href="{{ site.baseurl }}/es/">Capacitación para secretarios de barrio y de estaca</a>
+        {% if page.url != '/es/' %}
+          <a href="{{ site.baseurl }}/es/readiness-guide.html">Guía de preparación</a>
+          <a href="{{ site.baseurl }}/es/training-follow-up.html">Seguimiento de capacitación</a>
+          <a href="{{ site.baseurl }}/es/official-resources.html">Recursos oficiales</a>
+        {% endif %}
+        <a href="{{ site.baseurl }}/">English</a>
+      {% else %}
+        <a href="{{ site.baseurl }}/">{{ site.title }}</a>
+        {% if page.url != '/' %}
+          <a href="{{ site.baseurl }}/readiness-guide.html">Readiness Guide</a>
+          <a href="{{ site.baseurl }}/training-follow-up.html">Training Follow-Up</a>
+          <a href="{{ site.baseurl }}/official-resources.html">Official Resources</a>
+        {% endif %}
+        <a href="{{ site.baseurl }}/es/">Español</a>
       {% endif %}
     </nav>
 
     {{ content }}
 
     <footer>
-      <p>Not an official publication of The Church of Jesus Christ of Latter-day Saints. Follow the <a href="https://www.churchofjesuschrist.org/study/manual/general-handbook">General Handbook</a> first. <a href="https://github.com/walkingriver/lds-clerks">Source on GitHub</a>.</p>
+      {% if page.lang == 'es' %}
+        <p>No es una publicación oficial de La Iglesia de Jesucristo de los Santos de los Últimos Días. Siga primero el <a href="https://www.churchofjesuschrist.org/study/manual/general-handbook?lang=spa">Manual General</a>. <a href="https://github.com/walkingriver/lds-clerks">Código fuente en GitHub</a>.</p>
+      {% else %}
+        <p>Not an official publication of The Church of Jesus Christ of Latter-day Saints. Follow the <a href="https://www.churchofjesuschrist.org/study/manual/general-handbook">General Handbook</a> first. <a href="https://github.com/walkingriver/lds-clerks">Source on GitHub</a>.</p>
+      {% endif %}
     </footer>
   </div>
 </body>

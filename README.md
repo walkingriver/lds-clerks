@@ -4,6 +4,8 @@ Training handouts for **ward clerks** and the **stake clerks** who train them.
 
 **Live site:** <https://walkingriver.github.io/lds-clerks/>
 
+**Español:** [Capacitación para secretarios de barrio y de estaca](es/) (<https://walkingriver.github.io/lds-clerks/es/>)
+
 ## Guides
 
 - [Readiness Guide](readiness-guide.md): give when a clerk is newly called

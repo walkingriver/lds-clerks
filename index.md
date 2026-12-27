@@ -5,6 +5,8 @@ title: Ward and Stake Clerk Training
 
 # Ward and Stake Clerk Training Resources
 
+**Español:** [Capacitación para secretarios de barrio y de estaca](es/)
+
 Practical handouts for **new ward clerks** and the **stake clerks** who train them. Every guide links to official Church instructions on [ChurchofJesusChrist.org](https://www.churchofjesuschrist.org).
 
 ## Guides
